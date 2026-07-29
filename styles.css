@@ -238,6 +238,42 @@ em { font-family: Georgia, serif; font-weight: 400; }
 .email-link { display: inline-flex; justify-content: space-between; gap: 2rem; margin: 2rem auto 0; padding-bottom: .5rem; border-bottom: 1px solid var(--lime); color: var(--lime); font-family: "Manrope", sans-serif; font-size: clamp(1rem, 2.5vw, 1.8rem); font-weight: 600; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: 2rem var(--gutter); border-top: 1px solid var(--line); color: var(--muted); font-size: .7rem; }
 .site-footer .brand { color: var(--ink); }
+.footer-meta { display: flex; align-items: center; gap: 1.5rem; }
+.footer-meta a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .3rem; }
+.footer-meta a:hover { text-decoration-color: var(--lime); }
+
+.privacy-page { background: var(--paper); }
+.privacy-header { position: static; background: #080d11; color: var(--white); }
+.privacy-header .brand { color: var(--white); }
+.privacy-header .privacy-back { display: inline-flex; align-items: center; gap: .7rem; color: rgba(255,255,255,.72); font-size: .75rem; font-weight: 600; }
+.privacy-header .privacy-back:hover { color: var(--lime); }
+.privacy-main { max-width: 78rem; margin: 0 auto; padding: clamp(6rem, 11vw, 10rem) var(--gutter); }
+.privacy-hero { display: grid; grid-template-columns: .42fr 1fr; gap: clamp(2rem, 6vw, 7rem); padding-bottom: clamp(3rem, 7vw, 6rem); border-bottom: 1px solid var(--line); }
+.privacy-kicker { color: var(--muted); font-size: .65rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.privacy-hero h1 { max-width: 11ch; margin: 0; font-size: clamp(3.2rem, 8vw, 7.5rem); line-height: .9; letter-spacing: -.065em; }
+.privacy-hero h1 em { color: var(--lime-dark); font-family: "DM Sans", sans-serif; font-weight: 400; }
+.privacy-intro { align-self: end; max-width: 38rem; color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.2rem); }
+.privacy-date { display: block; margin-top: 1.5rem; color: var(--ink); font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.privacy-content { display: grid; grid-template-columns: .42fr 1fr; gap: clamp(2rem, 6vw, 7rem); padding-top: clamp(3rem, 7vw, 6rem); }
+.privacy-toc { align-self: start; position: sticky; top: 2rem; }
+.privacy-toc p { margin: 0 0 1rem; color: var(--muted); font-size: .62rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.privacy-toc ol { margin: 0; padding: 0; list-style: none; counter-reset: privacy-sections; }
+.privacy-toc li { counter-increment: privacy-sections; border-top: 1px solid var(--line); }
+.privacy-toc li:last-child { border-bottom: 1px solid var(--line); }
+.privacy-toc a { display: flex; gap: .8rem; padding: .7rem 0; color: var(--muted); font-size: .72rem; }
+.privacy-toc a::before { content: counter(privacy-sections, decimal-leading-zero); color: var(--lime-dark); font-size: .6rem; font-weight: 600; }
+.privacy-toc a:hover { color: var(--ink); }
+.privacy-sections { max-width: 45rem; }
+.privacy-section { scroll-margin-top: 2rem; padding: 0 0 3rem; margin-bottom: 3rem; border-bottom: 1px solid var(--line); }
+.privacy-section:last-child { margin-bottom: 0; }
+.privacy-section h2 { margin: 0 0 1.5rem; font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.05; letter-spacing: -.04em; }
+.privacy-section p, .privacy-section li { color: var(--muted); }
+.privacy-section p { margin: 0 0 1rem; }
+.privacy-section ul { margin: 1rem 0; padding-left: 1.2rem; }
+.privacy-section li { margin: .45rem 0; padding-left: .3rem; }
+.privacy-section strong { color: var(--ink); }
+.privacy-section a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--lime-dark); text-underline-offset: .2rem; }
+.privacy-note { padding: 1.25rem 1.5rem; border-left: 3px solid var(--lime); background: rgba(80,227,194,.08); }
 
 .article-dialog { width: min(46rem, calc(100% - 2rem)); max-height: calc(100svh - 2rem); padding: clamp(2rem, 6vw, 5rem); border: 0; background: var(--paper); color: var(--ink); box-shadow: 0 2rem 8rem rgba(0,0,0,.35); }
 .article-dialog::backdrop { background: rgba(16,18,16,.72); backdrop-filter: blur(4px); }
@@ -277,6 +313,9 @@ em { font-family: Georgia, serif; font-weight: 400; }
   .travel-gallery { grid-template-columns: 1fr 1fr; }
   .travel-large { grid-column: 1 / -1; grid-row: auto; }
   .travel-large .photo-placeholder { height: 34rem; }
+  .privacy-hero, .privacy-content { grid-template-columns: 1fr; }
+  .privacy-hero h1 { max-width: 13ch; }
+  .privacy-toc { position: static; }
 }
 
 @media (max-width: 620px) {
@@ -307,4 +346,8 @@ em { font-family: Georgia, serif; font-weight: 400; }
   .travel-large .photo-placeholder { height: 27rem; }
   .site-footer { align-items: flex-start; flex-direction: column; }
   .site-footer .brand > span:last-child { display: inline; }
+  .footer-meta { align-items: flex-start; flex-direction: column; gap: .7rem; }
+  .privacy-main { padding-top: 4.5rem; }
+  .privacy-hero h1 { font-size: clamp(2.8rem, 15vw, 4.5rem); }
+  .privacy-toc { display: none; }
 }
