@@ -149,6 +149,31 @@ em { font-family: Georgia, serif; font-weight: 400; }
 .project-card:last-child { border-bottom: 1px solid rgba(255,255,255,.16); }
 .project-number { align-self: start; color: rgba(255,255,255,.45); font-size: .7rem; }
 .project-preview { min-height: 19rem; padding: 2rem; overflow: hidden; }
+.project-visual-top { display: flex; justify-content: space-between; align-items: center; font-size: .6rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+.preview-ppk { display: flex; flex-direction: column; justify-content: space-between; background: var(--lime); color: #07100e; transform: rotate(-1deg); }
+.preview-ppk > strong, .preview-tfi > strong { font-family: "Manrope", sans-serif; font-size: clamp(5rem, 9vw, 8rem); line-height: .8; letter-spacing: -.1em; }
+.ppk-flow { display: flex; align-items: center; justify-content: space-between; gap: .5rem; font-size: .58rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
+.ppk-flow i { flex: 1; height: 1px; background: rgba(7,16,14,.35); }
+.preview-tfi { display: flex; flex-direction: column; justify-content: space-between; background: #142129; border: 1px solid rgba(80,227,194,.28); color: var(--white); }
+.preview-tfi > strong { color: var(--lime); }
+.fund-register { border-top: 1px solid var(--line); }
+.fund-register > div { display: flex; justify-content: space-between; padding: .55rem 0; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .6rem; text-transform: uppercase; letter-spacing: .08em; }
+.fund-register b { color: var(--lime); font-size: .55rem; }
+.preview-trading { position: relative; display: flex; flex-direction: column; justify-content: space-between; background: var(--orange); color: #110b08; transform: rotate(1deg); }
+.trading-quote { display: flex; justify-content: space-between; align-items: end; }
+.trading-quote strong { font-family: "Manrope", sans-serif; font-size: clamp(4rem, 8vw, 7rem); line-height: .8; letter-spacing: -.08em; }
+.trading-quote span { font-size: .65rem; font-weight: 600; letter-spacing: .12em; }
+.trading-chart { height: 4.5rem; display: flex; align-items: end; gap: .45rem; border-bottom: 1px solid rgba(17,11,8,.35); }
+.trading-chart i { flex: 1; background: #110b08; opacity: .72; }
+.trading-chart i:nth-child(1) { height: 28%; }
+.trading-chart i:nth-child(2) { height: 44%; }
+.trading-chart i:nth-child(3) { height: 38%; }
+.trading-chart i:nth-child(4) { height: 62%; }
+.trading-chart i:nth-child(5) { height: 54%; }
+.trading-chart i:nth-child(6) { height: 78%; }
+.trading-chart i:nth-child(7) { height: 92%; }
+.trading-status { display: flex; gap: .45rem; }
+.trading-status span { padding: .3rem .55rem; border: 1px solid rgba(17,11,8,.35); border-radius: 2rem; font-size: .55rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
 .preview-java { display: flex; flex-direction: column; justify-content: center; background: var(--lime); color: #07100e; font-family: Consolas, monospace; transform: rotate(-1deg); }
 .preview-java strong { font-size: clamp(1.4rem, 3vw, 2.8rem); margin-left: 1rem; }
 .preview-web { background: var(--orange); padding: 2.5rem; }
